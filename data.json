@@ -1,0 +1,106 @@
+{
+    "carousel": [
+        { 
+            "image": "assets/images/debora1.jpg", 
+            "caption": "PhD Student at PUC-Rio" 
+        },
+        { 
+            "image": "assets/images/debora2.jpg", 
+            "caption": "Associate Professor at Unimontes" 
+        },
+        { 
+            "image": "assets/images/debora3.jpg", 
+            "caption": "Research in Applied Mathematics" 
+        },
+         { 
+            "image": "assets/images/debora4.jpg", 
+            "caption": " Mathematics" 
+        }
+    ],
+    "personal_info": {
+        "name": "Débora Santos Rodrigues",
+        "title": "PhD Student (PUC-Rio) & Associate Professor (Unimontes)",
+        "email_puc": "debora.rodrigues@aluno.puc-rio.br",
+        "email_uni": "debora.rodrigues@unimontes.br",
+        "address": "Departamento de Matemática, Unimontes / PUC-Rio",
+        "profile_image": "assets/images/debora_profile.jpg",
+        "bio_paragraphs": [
+            "I am currently a PhD student in Applied Mathematics at the Pontifical Catholic University of Rio de Janeiro (PUC-Rio), working under the supervision of Prof. Sinésio Pesco and co-advised by Angélica Nardo Caseri.",
+            "I hold a Master's degree in Mathematics from Universidade Federal de Viçosa (UFV, 2013) and an Undergraduate degree from Unimontes (2011).",
+            "Since 2014, I have been working as an Associate Professor at Universidade Estadual de Montes Claros (Unimontes). My research interests lie in Artificial Intelligence, Data Science, Deep Learning, and the application of Geostatistical techniques (MPS) to weather forecasting."
+        ]
+    },
+    "research_interests": [
+        "Applied Mathematics",
+        "Artificial Intelligence & Deep Learning",
+        "Geostatistics (Multiple-Point Geostatistics)",
+        "Time-series Modeling & Computer Vision",
+        "Forecasting of Extreme Weather Events"
+    ],
+    "publications": [
+        {
+            "title": "Redes neurais LSTM aplicadas à previsão de eventos climáticos extremos e detecção de anomalias",
+            "authors": "Rodrigues, D. S., Caseri, A. N., Pesco, S.",
+            "journal": "XLIV Congresso Nacional de Matemática Aplicada e Computacional (CNMAC)",
+            "year": "2025",
+            "link": "#",
+            "has_pdf": false
+        },
+        {
+            "title": "Determination of Elastic and Mechanical Properties in CA-50 Steel by using Ultrasonic Waves",
+            "authors": "Lopes, M. H. T., Rodrigues, D. S., et al.",
+            "journal": "International Journal of Advanced Engineering Research and Science",
+            "year": "2022",
+            "link": "https://doi.org/10.22161/ijaers.99.25",
+            "has_pdf": true
+        },
+        {
+            "title": "Use of Polycrystalline Pellets of Natural Fluorite for Thermoluminescent Measures of Exposure to Ultraviolet Radiation",
+            "authors": "Santos, A. C. F., Lopes, M. H. T., Rodrigues, D. S., Rocca, R. R.",
+            "journal": "Brazilian Journal of Development",
+            "year": "2021",
+            "link": "https://doi.org/10.34117/bjdv7n7-563",
+            "has_pdf": true
+        }
+    ],
+    "teaching_history": [
+        { "year": 2025, "courses": ["Geometria Analítica", "Tópicos em IA (Pós-Graduação)"] },
+        { "year": 2024, "courses": ["Cálculo III", "Equações Diferenciais"] },
+        { "year": 2023, "courses": ["Álgebra Linear", "Cálculo Numérico"] },
+        { "year": 2022, "courses": ["Geometria Analítica", "Probabilidade e Estatística"] },
+        { "year": 2021, "courses": ["Cálculo I (Ensino Remoto)", "Álgebra Linear II"] },
+        { "year": 2020, "courses": ["Matemática Discreta", "Cálculo II"] },
+        { "year": 2019, "courses": ["Geometria Euclidiana", "Cálculo I"] },
+        { "year": 2018, "courses": ["Álgebra Abstrata", "Geometria Analítica"] },
+        { "year": 2017, "courses": ["Cálculo III", "Variáveis Complexas"] },
+        { "year": 2016, "courses": ["Álgebra Linear I", "Cálculo I"] },
+        { "year": 2015, "courses": ["Pré-Cálculo", "Geometria Analítica"] }
+    ],
+    "course_pages_pt": {
+        "ga_2025": {
+            "course_name": "Geometria Analítica",
+            "semester": "1º Semestre / 2025",
+            "schedule": "Terças e Quintas, 08:00 - 10:00. Sala 204 (CCET).",
+            "ementa": "Sistemas de coordenadas. Vetores no plano e no espaço. Produto escalar e vetorial. Retas e planos. Cônicas e Quádricas. Superfícies cilíndricas e de revolução. Coordenadas polares, cilíndricas e esféricas.",
+            "bibliography": [
+                "STEINBRUCH, A.; WINTERLE, P. Geometria Analítica. Pearson.",
+                "BOULOS, P.; CAMARGO, I. Geometria Analítica: Um Tratamento Vetorial.",
+                "LIMA, E. L. Coordenadas no Espaço. SBM."
+            ],
+            "evaluation_dates": [
+                { "date": "15/04/2025", "description": "Prova 1 (P1): Vetores e Retas" },
+                { "date": "10/06/2025", "description": "Prova 2 (P2): Planos e Cônicas" },
+                { "date": "05/07/2025", "description": "Prova Final (PF)" }
+            ],
+            "lecture_notes": [
+                { "title": "Aula 01: Vetores e Operações", "file": "assets/docs/ga_aula01.pdf", "date": "2025-02-20" },
+                { "title": "Lista de Exercícios 1", "file": "assets/docs/ga_lista1.pdf", "date": "2025-03-05" },
+                { "title": "Notas: Produto Vetorial", "file": "assets/docs/ga_prod_vetorial.pdf", "date": "2025-03-15" }
+            ]
+        }
+    },
+    "links": {
+        "orcid": "https://orcid.org/0009-0009-6283-9024",
+        "lattes": "#"
+    }
+}
